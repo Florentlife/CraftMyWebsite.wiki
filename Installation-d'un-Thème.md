@@ -13,3 +13,5 @@ Une fois fait, retournez sur votre site dans la catégorie Thèmes, le thème de
 Voilà le thème est installé ! 
 
 La vidéo qui peu vous aidez: https://www.youtube.com/watch?v=Qe98ltH0Vc0&t
+
+Télécharger les thèmes disponibles avec la dernières version de craftmywebsite: https://craftmywebsite.fr/forum/index.php?resources/featured
